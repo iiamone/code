@@ -1,0 +1,787 @@
+dataset,file,linearisation,algorithm,band,h_symbols_bits,h_index_bits,gain_pct
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,1,12.1565,12.1085,0.3944
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,2,14.3947,14.4879,-0.6473
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,3,13.3693,13.4093,-0.2988
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,4,14.9035,14.9805,-0.5169
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,5,14.4087,14.4517,-0.2983
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,6,14.9556,15.024,-0.4575
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,7,11.3903,11.2001,1.6696
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,8,14.911,14.908,0.0206
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,9,14.0449,14.0428,0.0145
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,10,13.4687,13.4415,0.2018
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,11,14.8311,14.8223,0.059
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,12,12.0424,11.9218,1.0013
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,13,14.2135,14.2557,-0.2968
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,14,13.5829,13.5304,0.3866
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,15,14.2593,14.2862,-0.1885
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,16,10.9537,10.7178,2.154
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,1,12.1565,13.6305,-12.1254
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,2,14.3947,14.7203,-2.2622
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,3,13.3693,14.1079,-5.5244
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,4,14.9035,15.0701,-1.1176
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,5,14.4087,14.7486,-2.3587
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,6,14.9556,15.1006,-0.9692
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,7,11.3903,13.3932,-17.5845
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,8,14.911,15.067,-1.046
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,9,14.0449,14.527,-3.4331
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,10,13.4687,14.2033,-5.4542
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,11,14.8311,15.0752,-1.6462
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,12,12.0424,13.5845,-12.8051
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,13,14.2135,14.5982,-2.7066
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,14,13.5829,14.2537,-4.9387
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,15,14.2593,14.6155,-2.4974
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,16,10.9537,13.2814,-21.2508
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,1,12.1565,13.4225,-10.414
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,2,14.3947,14.4722,-0.5384
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,3,13.3693,13.9562,-4.3895
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,4,14.9035,14.8564,0.3158
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,5,14.4087,14.501,-0.6403
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,6,14.9556,14.8563,0.6638
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,7,11.3903,13.0909,-14.9302
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,8,14.911,14.8253,0.5748
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,9,14.0449,14.28,-1.6743
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,10,13.4687,13.9763,-3.7687
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,11,14.8311,14.8349,-0.0259
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,12,12.0424,13.3436,-10.8052
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,13,14.2135,14.202,0.0809
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,14,13.5829,13.9074,-2.3894
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,15,14.2593,14.1847,0.5234
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,16,10.9537,12.678,-15.7421
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,1,12.1269,11.8128,2.5903
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,2,14.4003,14.3668,0.2331
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,3,13.4287,13.3122,0.8678
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,4,15.0845,15.1163,-0.2107
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,5,14.3793,14.3182,0.4254
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,6,15.115,15.067,0.3176
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,7,11.1966,10.8373,3.2089
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,8,14.9824,14.9529,0.1967
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,9,13.8052,13.7189,0.6254
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,10,13.608,13.4543,1.1298
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,11,14.6997,14.6555,0.3008
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,12,11.8441,11.5796,2.2334
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,13,14.4328,14.3002,0.9188
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,14,13.6794,13.546,0.9749
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,15,14.5848,14.3728,1.4538
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,16,11.2849,10.7487,4.7519
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,1,12.1269,13.7502,-13.3856
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,2,14.4003,14.986,-4.0673
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,3,13.4287,14.3895,-7.1548
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,4,15.0845,15.3983,-2.0798
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,5,14.3793,14.9203,-3.7623
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,6,15.115,15.4607,-2.2869
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,7,11.1966,13.3671,-19.3847
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,8,14.9824,15.3294,-2.3163
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,9,13.8052,14.5678,-5.5234
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,10,13.608,14.5659,-7.0391
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,11,14.6997,15.1475,-3.0463
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,12,11.8441,13.6889,-15.5756
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,13,14.4328,14.9663,-3.6962
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,14,13.6794,14.6093,-6.7975
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,15,14.5848,15.0649,-3.2913
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,16,11.2849,13.3035,-17.8873
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,1,12.1269,13.4566,-10.965
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,2,14.4003,14.6565,-1.7788
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,3,13.4287,14.1258,-5.1909
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,4,15.0845,15.1871,-0.6802
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,5,14.3793,14.6351,-1.7784
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,6,15.115,15.1956,-0.5334
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,7,11.1966,13.0457,-16.5147
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,8,14.9824,15.0679,-0.5711
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,9,13.8052,14.3507,-3.951
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,10,13.608,14.239,-4.6368
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,11,14.6997,14.913,-1.4506
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,12,11.8441,13.4636,-13.6737
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,13,14.4328,14.6092,-1.2222
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,14,13.6794,14.2416,-4.1101
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,15,14.5848,14.6673,-0.5657
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,16,11.2849,12.688,-12.4332
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,1,12.2486,12.0109,1.9409
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,2,14.5063,14.4306,0.5217
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,3,13.4883,13.3762,0.8311
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,4,15.3966,15.3267,0.4546
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,5,14.4397,14.3744,0.4525
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,6,15.185,15.1153,0.4589
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,7,11.3226,11.1047,1.9245
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,8,15.1449,15.0934,0.3401
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,9,13.9497,13.8646,0.6102
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,10,13.6673,13.58,0.639
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,11,14.9052,14.8516,0.3598
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,12,11.9901,11.8203,1.4166
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,13,14.4177,14.3692,0.3366
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,14,13.835,13.7702,0.4685
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,15,14.4436,14.4213,0.1544
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,16,11.1428,10.9555,1.681
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,1,12.2486,13.9615,-13.9847
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,2,14.5063,14.9612,-3.1362
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,3,13.4883,14.4068,-6.8102
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,4,15.3966,15.5492,-0.9908
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,5,14.4397,14.9201,-3.3263
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,6,15.185,15.4104,-1.4844
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,7,11.3226,13.6247,-20.3316
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,8,15.1449,15.3733,-1.5085
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,9,13.9497,14.6215,-4.8156
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,10,13.6673,14.5516,-6.4699
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,11,14.9052,15.2068,-2.0231
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,12,11.9901,13.8646,-15.633
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,13,14.4177,14.9011,-3.3524
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,14,13.835,14.5579,-5.2249
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,15,14.4436,14.9336,-3.3924
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,16,11.1428,13.5476,-21.5821
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,1,12.2486,13.7891,-12.5767
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,2,14.5063,14.7715,-1.8283
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,3,13.4883,14.2407,-5.5786
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,4,15.3966,15.4282,-0.2052
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,5,14.4397,14.7454,-2.1166
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,6,15.185,15.2573,-0.4757
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,7,11.3226,13.336,-17.7822
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,8,15.1449,15.2183,-0.4848
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,9,13.9497,14.4036,-3.2537
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,10,13.6673,14.3932,-5.3108
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,11,14.9052,15.0246,-0.8011
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,12,11.9901,13.707,-14.3188
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,13,14.4177,14.6677,-1.7338
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,14,13.835,14.3194,-3.501
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,15,14.4436,14.7034,-1.7988
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,16,11.1428,13.199,-18.4531
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,1,12.3409,12.3037,0.3011
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,2,14.6776,14.7889,-0.7584
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,3,13.6223,13.6962,-0.5428
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,4,14.6864,14.8129,-0.8611
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,5,14.5321,14.6437,-0.7679
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,6,15.1737,15.256,-0.5423
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,7,11.2962,11.1889,0.9496
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,8,15.0861,15.1829,-0.6417
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,9,13.9458,14.0343,-0.6351
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,10,13.6512,13.6053,0.3362
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,11,14.9064,14.9746,-0.4569
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,12,11.9726,11.9363,0.3029
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,13,14.3963,14.397,-0.0055
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,14,13.8677,13.8431,0.1771
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,15,14.3694,14.3436,0.1792
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,16,11.0752,10.7276,3.1391
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,1,12.3409,13.7334,-11.2842
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,2,14.6776,15.0263,-2.3757
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,3,13.6223,14.4031,-5.7317
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,4,14.6864,14.9248,-1.6227
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,5,14.5321,14.9428,-2.8265
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,6,15.1737,15.3591,-1.2216
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,7,11.2962,13.3259,-17.9677
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,8,15.0861,15.3129,-1.5031
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,9,13.9458,14.5802,-4.5496
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,10,13.6512,14.3957,-5.4539
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,11,14.9064,15.1902,-1.9034
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,12,11.9726,13.6003,-13.596
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,13,14.3963,14.7809,-2.6718
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,14,13.8677,14.4697,-4.3413
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,15,14.3694,14.7577,-2.7027
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,16,11.0752,13.1597,-18.8209
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,1,12.3409,13.5223,-9.5736
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,2,14.6776,14.6852,-0.0523
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,3,13.6223,14.1897,-4.1655
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,4,14.6864,14.7653,-0.5371
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,5,14.5321,14.6214,-0.6147
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,6,15.1737,15.1262,0.3134
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,7,11.2962,13.0215,-15.2731
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,8,15.0861,15.0133,0.4827
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,9,13.9458,14.2633,-2.2772
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,10,13.6512,14.0934,-3.239
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,11,14.9064,14.8605,0.3085
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,12,11.9726,13.3655,-11.6344
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,13,14.3963,14.3439,0.3638
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,14,13.8677,14.0585,-1.376
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,15,14.3694,14.2964,0.5077
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,16,11.0752,12.6475,-14.1958
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,1,11.1606,10.9405,1.9723
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,2,13.4678,13.5361,-0.5073
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,3,12.4043,12.3546,0.4004
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,4,12.8902,13.0299,-1.0839
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,5,13.2875,13.3201,-0.2449
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,6,13.1003,13.2518,-1.1565
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,7,10.0357,9.7929,2.4197
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,8,13.2671,13.4015,-1.0133
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,9,12.6873,12.703,-0.1237
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,10,12.0565,12.0709,-0.1196
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,11,13.4646,13.5538,-0.6627
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,12,10.6772,10.5368,1.3148
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,13,12.773,12.8598,-0.6791
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,14,12.2996,12.3248,-0.2052
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,15,12.7297,12.7913,-0.4842
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,16,9.4733,9.1437,3.4798
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,1,11.1606,12.5405,-12.364
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,2,13.4678,13.8041,-2.4968
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,3,12.4043,13.0068,-4.8577
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,4,12.8902,13.3874,-3.8568
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,5,13.2875,13.7203,-3.2567
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,6,13.1003,13.4079,-2.3476
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,7,10.0357,11.9534,-19.1088
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,8,13.2671,13.5839,-2.3877
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,9,12.6873,13.1802,-3.8845
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,10,12.0565,13.0093,-7.9031
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,11,13.4646,13.8021,-2.5066
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,12,10.6772,12.3253,-15.4361
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,13,12.773,13.2743,-3.9242
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,14,12.2996,13.0131,-5.8014
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,15,12.7297,13.1891,-3.609
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,16,9.4733,11.7459,-23.9885
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,1,11.1606,12.2713,-9.9517
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,2,13.4678,13.4065,0.4554
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,3,12.4043,12.6378,-1.8826
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,4,12.8902,13.1278,-1.8429
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,5,13.2875,13.3236,-0.2716
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,6,13.1003,13.2683,-1.2825
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,7,10.0357,11.6953,-16.5373
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,8,13.2671,13.3241,-0.4299
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,9,12.6873,12.7146,-0.2144
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,10,12.0565,12.6717,-5.1027
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,11,13.4646,13.4027,0.46
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,12,10.6772,12.0946,-13.2758
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,13,12.773,12.7588,0.1115
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,14,12.2996,12.5307,-1.8793
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,15,12.7297,12.6493,0.631
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,16,9.4733,11.2819,-19.091
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,1,12.0359,11.9903,0.3788
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,2,14.2345,14.3776,-1.005
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,3,13.1337,13.1917,-0.4412
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,4,14.3657,14.4413,-0.5265
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,5,13.9637,14.0604,-0.6922
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,6,14.5834,14.6709,-0.6002
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,7,10.8398,10.6228,2.0014
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,8,14.4631,14.5686,-0.7297
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,9,13.3254,13.3845,-0.4439
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,10,13.4156,13.4275,-0.0883
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,11,14.3345,14.3635,-0.2024
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,12,11.4027,11.2692,1.1706
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,13,14.2575,14.2851,-0.1937
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,14,13.317,13.3775,-0.4538
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,15,14.4738,14.4937,-0.1375
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,16,11.1676,10.9376,2.0598
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,1,12.0359,13.4238,-11.5311
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,2,14.2345,14.5778,-2.4115
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,3,13.1337,13.858,-5.5146
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,4,14.3657,14.5951,-1.5966
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,5,13.9637,14.3751,-2.9457
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,6,14.5834,14.7741,-1.3076
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,7,10.8398,12.9617,-19.5753
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,8,14.4631,14.7124,-1.7241
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,9,13.3254,14.0323,-5.305
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,10,13.4156,14.1818,-5.7109
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,11,14.3345,14.6076,-1.905
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,12,11.4027,13.1553,-15.3704
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,13,14.2575,14.6524,-2.7705
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,14,13.317,14.0288,-5.3451
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,15,14.4738,14.8075,-2.3056
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,16,11.1676,13.0109,-16.5061
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,1,12.0359,13.3157,-10.6333
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,2,14.2345,14.2338,0.0051
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,3,13.1337,13.5993,-3.5451
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,4,14.3657,14.4343,-0.4774
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,5,13.9637,14.072,-0.7751
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,6,14.5834,14.5117,0.492
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,7,10.8398,12.5811,-16.0639
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,8,14.4631,14.3863,0.5312
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,9,13.3254,13.7875,-3.4675
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,10,13.4156,13.9966,-4.3303
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,11,14.3345,14.2831,0.3584
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,12,11.4027,12.9364,-13.451
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,13,14.2575,14.3657,-0.759
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,14,13.317,13.647,-2.4775
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,15,14.4738,14.4981,-0.1675
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,16,11.1676,12.5402,-12.2911
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,1,13.1096,12.9181,1.4613
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,2,14.7839,14.6933,0.6128
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,3,13.5457,13.4015,1.0649
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,4,15.6405,15.5746,0.4211
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,5,14.3989,14.3113,0.6089
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,6,15.2152,15.1475,0.4451
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,7,11.0757,10.8045,2.4491
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,8,14.9412,14.863,0.5233
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,9,13.7801,13.6613,0.8622
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,10,13.1779,13.0311,1.1138
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,11,14.6454,14.5503,0.6493
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,12,11.7635,11.5488,1.8247
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,13,13.8921,13.7829,0.786
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,14,13.4859,13.3304,1.153
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,15,13.7814,13.6256,1.1306
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,16,10.466,10.0363,4.106
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,1,13.1096,14.3105,-9.1605
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,2,14.7839,15.1828,-2.6983
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,3,13.5457,14.4621,-6.7647
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,4,15.6405,15.7251,-0.5409
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,5,14.3989,14.9895,-4.1018
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,6,15.2152,15.4653,-1.6438
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,7,11.0757,13.5999,-22.7897
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,8,14.9412,15.2634,-2.157
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,9,13.7801,14.5497,-5.5843
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,10,13.1779,14.3839,-9.152
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,11,14.6454,15.0898,-3.0347
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,12,11.7635,13.9197,-18.3302
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,13,13.8921,14.6353,-5.3498
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,14,13.4859,14.4052,-6.8169
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,15,13.7814,14.5715,-5.7326
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,16,10.466,13.2449,-26.5508
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,1,13.1096,13.9973,-6.7714
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,2,14.7839,14.977,-1.3065
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,3,13.5457,14.1299,-4.3126
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,4,15.6405,15.666,-0.1633
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,5,14.3989,14.8829,-3.3609
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,6,15.2152,15.3806,-1.087
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,7,11.0757,13.1012,-18.2877
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,8,14.9412,15.0982,-1.0509
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,9,13.7801,14.1786,-2.8913
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,10,13.1779,14.2149,-7.8696
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,11,14.6454,14.9318,-1.956
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,12,11.7635,13.6079,-15.6789
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,13,13.8921,14.3069,-2.9859
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,14,13.4859,14.0544,-4.2156
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,15,13.7814,14.1493,-2.669
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,16,10.466,12.4623,-19.074
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,1,12.0953,11.1553,7.7711
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,2,14.1849,13.3645,5.7836
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,3,13.06,12.1873,6.6818
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,4,15.1768,14.542,4.1823
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,5,13.9437,13.2179,5.2054
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,6,14.7598,14.1133,4.3799
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,7,10.6558,9.501,10.8377
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,8,14.4919,13.8426,4.4803
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,9,13.3375,12.5604,5.8262
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,10,12.7807,11.9303,6.6543
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,11,14.1974,13.485,5.0177
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,12,11.3381,10.3061,9.1021
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,13,13.5021,12.7444,5.6113
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,14,13.0483,12.1923,6.5605
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,15,13.4889,12.7237,5.6728
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,16,10.1986,8.8598,13.1272
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,1,12.0953,13.9061,-14.9712
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,2,14.1849,14.7765,-4.1706
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,3,13.06,14.1418,-8.2838
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,4,15.1768,15.3393,-1.0708
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,5,13.9437,14.7573,-5.8346
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,6,14.7598,15.1949,-2.9479
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,7,10.6558,13.0821,-22.7698
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,8,14.4919,15.0428,-3.802
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,9,13.3375,14.3174,-7.3468
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,10,12.7807,14.1933,-11.0521
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,11,14.1974,14.8131,-4.3369
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,12,11.3381,13.5443,-19.4589
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,13,13.5021,14.3608,-6.3599
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,14,13.0483,14.1007,-8.0656
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,15,13.4889,14.2992,-6.0075
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,16,10.1986,12.6658,-24.1911
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,1,12.0953,13.0872,-8.2013
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,2,14.1849,14.1683,0.1168
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,3,13.06,13.3491,-2.214
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,4,15.1768,15.0065,1.1218
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,5,13.9437,14.1697,-1.621
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,6,14.7598,14.7286,0.2111
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,7,10.6558,12.096,-13.5157
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,8,14.4919,14.5177,-0.1787
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,9,13.3375,13.6083,-2.0305
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,10,12.7807,13.5083,-5.6925
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,11,14.1974,14.1994,-0.0146
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,12,11.3381,12.7499,-12.4519
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,13,13.5021,13.5427,-0.301
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,14,13.0483,13.2951,-1.8913
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,15,13.4889,13.4196,0.5136
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,16,10.1986,11.4734,-12.4995
+CAVE,glass_tiles_ms.npy,BSQ,MTF,1,12.8891,13.0637,-1.3553
+CAVE,glass_tiles_ms.npy,BSQ,MTF,2,13.1071,13.4225,-2.4059
+CAVE,glass_tiles_ms.npy,BSQ,MTF,3,13.3803,13.6653,-2.1298
+CAVE,glass_tiles_ms.npy,BSQ,MTF,4,13.2995,13.6819,-2.8749
+CAVE,glass_tiles_ms.npy,BSQ,MTF,5,13.3099,13.682,-2.7954
+CAVE,glass_tiles_ms.npy,BSQ,MTF,6,13.1773,13.5569,-2.881
+CAVE,glass_tiles_ms.npy,BSQ,MTF,7,13.0496,13.4154,-2.8034
+CAVE,glass_tiles_ms.npy,BSQ,MTF,8,13.1148,13.482,-2.7997
+CAVE,glass_tiles_ms.npy,BSQ,MTF,9,13.1948,13.5525,-2.7109
+CAVE,glass_tiles_ms.npy,BSQ,MTF,10,13.1242,13.4803,-2.7136
+CAVE,glass_tiles_ms.npy,BSQ,MTF,11,13.2294,13.5569,-2.4756
+CAVE,glass_tiles_ms.npy,BSQ,MTF,12,13.3043,13.6593,-2.6683
+CAVE,glass_tiles_ms.npy,BSQ,MTF,13,13.4751,13.7874,-2.3175
+CAVE,glass_tiles_ms.npy,BSQ,MTF,14,13.501,13.7929,-2.1622
+CAVE,glass_tiles_ms.npy,BSQ,MTF,15,13.4541,13.7546,-2.234
+CAVE,glass_tiles_ms.npy,BSQ,MTF,16,13.3323,13.6384,-2.2954
+CAVE,glass_tiles_ms.npy,BSQ,MTF,17,13.2893,13.5919,-2.277
+CAVE,glass_tiles_ms.npy,BSQ,MTF,18,13.313,13.607,-2.2078
+CAVE,glass_tiles_ms.npy,BSQ,MTF,19,13.4699,13.7799,-2.3018
+CAVE,glass_tiles_ms.npy,BSQ,MTF,20,13.5864,13.8596,-2.011
+CAVE,glass_tiles_ms.npy,BSQ,MTF,21,13.6289,13.9204,-2.1393
+CAVE,glass_tiles_ms.npy,BSQ,MTF,22,13.6813,13.9852,-2.2214
+CAVE,glass_tiles_ms.npy,BSQ,MTF,23,13.732,14.046,-2.2871
+CAVE,glass_tiles_ms.npy,BSQ,MTF,24,13.7397,14.0635,-2.3565
+CAVE,glass_tiles_ms.npy,BSQ,MTF,25,13.6982,14.0192,-2.343
+CAVE,glass_tiles_ms.npy,BSQ,MTF,26,13.7398,14.0312,-2.1211
+CAVE,glass_tiles_ms.npy,BSQ,MTF,27,13.829,14.1065,-2.0068
+CAVE,glass_tiles_ms.npy,BSQ,MTF,28,13.8736,14.1187,-1.7667
+CAVE,glass_tiles_ms.npy,BSQ,MTF,29,14.0794,14.2935,-1.5206
+CAVE,glass_tiles_ms.npy,BSQ,MTF,30,14.278,14.4675,-1.3269
+CAVE,glass_tiles_ms.npy,BSQ,MTF,31,14.4335,14.608,-1.2092
+CAVE,glass_tiles_ms.npy,BIP,MTF,1,12.8891,14.5122,-12.5931
+CAVE,glass_tiles_ms.npy,BIP,MTF,2,13.1071,14.4419,-10.1835
+CAVE,glass_tiles_ms.npy,BIP,MTF,3,13.3803,14.3205,-7.0269
+CAVE,glass_tiles_ms.npy,BIP,MTF,4,13.2995,14.1922,-6.7123
+CAVE,glass_tiles_ms.npy,BIP,MTF,5,13.3099,14.1478,-6.2953
+CAVE,glass_tiles_ms.npy,BIP,MTF,6,13.1773,13.9908,-6.174
+CAVE,glass_tiles_ms.npy,BIP,MTF,7,13.0496,13.8515,-6.1453
+CAVE,glass_tiles_ms.npy,BIP,MTF,8,13.1148,13.8389,-5.5207
+CAVE,glass_tiles_ms.npy,BIP,MTF,9,13.1948,13.8258,-4.782
+CAVE,glass_tiles_ms.npy,BIP,MTF,10,13.1242,13.7868,-5.0488
+CAVE,glass_tiles_ms.npy,BIP,MTF,11,13.2294,13.8127,-4.4089
+CAVE,glass_tiles_ms.npy,BIP,MTF,12,13.3043,13.8914,-4.4128
+CAVE,glass_tiles_ms.npy,BIP,MTF,13,13.4751,13.909,-3.2204
+CAVE,glass_tiles_ms.npy,BIP,MTF,14,13.501,13.9595,-3.3961
+CAVE,glass_tiles_ms.npy,BIP,MTF,15,13.4541,13.9168,-3.439
+CAVE,glass_tiles_ms.npy,BIP,MTF,16,13.3323,13.869,-4.0254
+CAVE,glass_tiles_ms.npy,BIP,MTF,17,13.2893,13.8888,-4.5107
+CAVE,glass_tiles_ms.npy,BIP,MTF,18,13.313,13.8818,-4.2726
+CAVE,glass_tiles_ms.npy,BIP,MTF,19,13.4699,13.9317,-3.4288
+CAVE,glass_tiles_ms.npy,BIP,MTF,20,13.5864,13.9604,-2.7533
+CAVE,glass_tiles_ms.npy,BIP,MTF,21,13.6289,13.9917,-2.6619
+CAVE,glass_tiles_ms.npy,BIP,MTF,22,13.6813,13.9633,-2.0611
+CAVE,glass_tiles_ms.npy,BIP,MTF,23,13.732,13.9721,-1.7485
+CAVE,glass_tiles_ms.npy,BIP,MTF,24,13.7397,13.9764,-1.7226
+CAVE,glass_tiles_ms.npy,BIP,MTF,25,13.6982,13.9858,-2.0992
+CAVE,glass_tiles_ms.npy,BIP,MTF,26,13.7398,14.0104,-1.97
+CAVE,glass_tiles_ms.npy,BIP,MTF,27,13.829,14.0858,-1.8574
+CAVE,glass_tiles_ms.npy,BIP,MTF,28,13.8736,14.1771,-2.1882
+CAVE,glass_tiles_ms.npy,BIP,MTF,29,14.0794,14.4037,-2.3035
+CAVE,glass_tiles_ms.npy,BIP,MTF,30,14.278,14.5908,-2.1906
+CAVE,glass_tiles_ms.npy,BIP,MTF,31,14.4335,14.7114,-1.9258
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,1,12.8891,14.166,-9.9068
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,2,13.1071,14.1267,-7.7788
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,3,13.3803,13.9481,-4.244
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,4,13.2995,13.7271,-3.2146
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,5,13.3099,13.6802,-2.782
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,6,13.1773,13.4924,-2.3917
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,7,13.0496,13.3661,-2.4252
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,8,13.1148,13.3666,-1.9196
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,9,13.1948,13.268,-0.5546
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,10,13.1242,13.2067,-0.6288
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,11,13.2294,13.2837,-0.41
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,12,13.3043,13.4518,-1.1088
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,13,13.4751,13.4605,0.1083
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,14,13.501,13.5275,-0.1964
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,15,13.4541,13.5148,-0.4514
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,16,13.3323,13.5275,-1.4642
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,17,13.2893,13.4167,-0.9585
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,18,13.313,13.3786,-0.4924
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,19,13.4699,13.4333,0.2718
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,20,13.5864,13.5321,0.3992
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,21,13.6289,13.5063,0.8993
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,22,13.6813,13.4696,1.5477
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,23,13.732,13.4582,1.9937
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,24,13.7397,13.4773,1.9096
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,25,13.6982,13.536,1.1846
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,26,13.7398,13.5728,1.2154
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,27,13.829,13.6759,1.1071
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,28,13.8736,13.7929,0.5817
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,29,14.0794,14.0136,0.4674
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,30,14.278,14.2692,0.0619
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,31,14.4335,14.4914,-0.4013
+Pavia,pavia_university.npy,BSQ,MTF,1,10.5761,10.8967,-3.031
+Pavia,pavia_university.npy,BSQ,MTF,2,10.5978,10.9107,-2.9528
+Pavia,pavia_university.npy,BSQ,MTF,3,10.6235,10.92,-2.7911
+Pavia,pavia_university.npy,BSQ,MTF,4,10.6706,10.9628,-2.738
+Pavia,pavia_university.npy,BSQ,MTF,5,10.6897,10.9891,-2.8008
+Pavia,pavia_university.npy,BSQ,MTF,6,10.6751,10.9869,-2.9204
+Pavia,pavia_university.npy,BSQ,MTF,7,10.6779,10.9902,-2.9241
+Pavia,pavia_university.npy,BSQ,MTF,8,10.6903,10.9957,-2.857
+Pavia,pavia_university.npy,BSQ,MTF,9,10.7135,11.0115,-2.7811
+Pavia,pavia_university.npy,BSQ,MTF,10,10.7444,11.038,-2.7327
+Pavia,pavia_university.npy,BSQ,MTF,11,10.7794,11.0657,-2.6567
+Pavia,pavia_university.npy,BSQ,MTF,12,10.7976,11.0723,-2.5439
+Pavia,pavia_university.npy,BSQ,MTF,13,10.8218,11.0885,-2.4645
+Pavia,pavia_university.npy,BSQ,MTF,14,10.849,11.1135,-2.4388
+Pavia,pavia_university.npy,BSQ,MTF,15,10.8732,11.1284,-2.3465
+Pavia,pavia_university.npy,BSQ,MTF,16,10.8946,11.1451,-2.2989
+Pavia,pavia_university.npy,BSQ,MTF,17,10.9182,11.1643,-2.2541
+Pavia,pavia_university.npy,BSQ,MTF,18,10.9374,11.1781,-2.2011
+Pavia,pavia_university.npy,BSQ,MTF,19,10.9534,11.1924,-2.1816
+Pavia,pavia_university.npy,BSQ,MTF,20,10.9692,11.2076,-2.1733
+Pavia,pavia_university.npy,BSQ,MTF,21,10.9803,11.216,-2.147
+Pavia,pavia_university.npy,BSQ,MTF,22,10.9864,11.2267,-2.1879
+Pavia,pavia_university.npy,BSQ,MTF,23,10.9863,11.2322,-2.2377
+Pavia,pavia_university.npy,BSQ,MTF,24,10.983,11.2374,-2.3171
+Pavia,pavia_university.npy,BSQ,MTF,25,10.9859,11.2498,-2.4025
+Pavia,pavia_university.npy,BSQ,MTF,26,10.998,11.269,-2.4641
+Pavia,pavia_university.npy,BSQ,MTF,27,10.9998,11.2766,-2.5163
+Pavia,pavia_university.npy,BSQ,MTF,28,10.9976,11.2821,-2.5865
+Pavia,pavia_university.npy,BSQ,MTF,29,11.0003,11.2846,-2.5848
+Pavia,pavia_university.npy,BSQ,MTF,30,11.0116,11.2926,-2.5515
+Pavia,pavia_university.npy,BSQ,MTF,31,11.0285,11.3122,-2.5719
+Pavia,pavia_university.npy,BSQ,MTF,32,11.0405,11.3188,-2.5203
+Pavia,pavia_university.npy,BSQ,MTF,33,11.0551,11.3277,-2.4649
+Pavia,pavia_university.npy,BSQ,MTF,34,11.0813,11.3445,-2.3752
+Pavia,pavia_university.npy,BSQ,MTF,35,11.1103,11.3668,-2.3088
+Pavia,pavia_university.npy,BSQ,MTF,36,11.1397,11.3831,-2.1843
+Pavia,pavia_university.npy,BSQ,MTF,37,11.1679,11.4009,-2.0867
+Pavia,pavia_university.npy,BSQ,MTF,38,11.1903,11.4149,-2.0066
+Pavia,pavia_university.npy,BSQ,MTF,39,11.2072,11.4254,-1.9475
+Pavia,pavia_university.npy,BSQ,MTF,40,11.2178,11.4258,-1.8549
+Pavia,pavia_university.npy,BSQ,MTF,41,11.2238,11.423,-1.7748
+Pavia,pavia_university.npy,BSQ,MTF,42,11.2265,11.423,-1.7498
+Pavia,pavia_university.npy,BSQ,MTF,43,11.2324,11.4222,-1.6899
+Pavia,pavia_university.npy,BSQ,MTF,44,11.2407,11.4304,-1.6876
+Pavia,pavia_university.npy,BSQ,MTF,45,11.2516,11.4299,-1.585
+Pavia,pavia_university.npy,BSQ,MTF,46,11.2617,11.4385,-1.5697
+Pavia,pavia_university.npy,BSQ,MTF,47,11.2657,11.4371,-1.5207
+Pavia,pavia_university.npy,BSQ,MTF,48,11.2678,11.4392,-1.5211
+Pavia,pavia_university.npy,BSQ,MTF,49,11.2716,11.4424,-1.5157
+Pavia,pavia_university.npy,BSQ,MTF,50,11.267,11.4353,-1.4941
+Pavia,pavia_university.npy,BSQ,MTF,51,11.2712,11.4359,-1.4614
+Pavia,pavia_university.npy,BSQ,MTF,52,11.2814,11.4453,-1.4533
+Pavia,pavia_university.npy,BSQ,MTF,53,11.2876,11.4506,-1.4436
+Pavia,pavia_university.npy,BSQ,MTF,54,11.2945,11.4551,-1.4217
+Pavia,pavia_university.npy,BSQ,MTF,55,11.2943,11.4522,-1.398
+Pavia,pavia_university.npy,BSQ,MTF,56,11.2942,11.4511,-1.3889
+Pavia,pavia_university.npy,BSQ,MTF,57,11.2986,11.4526,-1.3628
+Pavia,pavia_university.npy,BSQ,MTF,58,11.3074,11.4624,-1.3711
+Pavia,pavia_university.npy,BSQ,MTF,59,11.3151,11.4659,-1.3326
+Pavia,pavia_university.npy,BSQ,MTF,60,11.3169,11.4699,-1.3526
+Pavia,pavia_university.npy,BSQ,MTF,61,11.3203,11.4761,-1.3758
+Pavia,pavia_university.npy,BSQ,MTF,62,11.3257,11.4805,-1.3667
+Pavia,pavia_university.npy,BSQ,MTF,63,11.3296,11.4844,-1.3658
+Pavia,pavia_university.npy,BSQ,MTF,64,11.3278,11.4816,-1.3575
+Pavia,pavia_university.npy,BSQ,MTF,65,11.3176,11.4753,-1.3935
+Pavia,pavia_university.npy,BSQ,MTF,66,11.3078,11.4662,-1.4009
+Pavia,pavia_university.npy,BSQ,MTF,67,11.3042,11.4718,-1.4828
+Pavia,pavia_university.npy,BSQ,MTF,68,11.2751,11.4683,-1.7135
+Pavia,pavia_university.npy,BSQ,MTF,69,11.2215,11.4517,-2.0513
+Pavia,pavia_university.npy,BSQ,MTF,70,11.1567,11.4251,-2.4061
+Pavia,pavia_university.npy,BSQ,MTF,71,11.1075,11.3936,-2.576
+Pavia,pavia_university.npy,BSQ,MTF,72,11.0817,11.3666,-2.5709
+Pavia,pavia_university.npy,BSQ,MTF,73,11.0874,11.3563,-2.4251
+Pavia,pavia_university.npy,BSQ,MTF,74,11.1404,11.3887,-2.229
+Pavia,pavia_university.npy,BSQ,MTF,75,11.2272,11.4581,-2.0565
+Pavia,pavia_university.npy,BSQ,MTF,76,11.3332,11.5439,-1.8586
+Pavia,pavia_university.npy,BSQ,MTF,77,11.4346,11.6415,-1.8101
+Pavia,pavia_university.npy,BSQ,MTF,78,11.5232,11.7237,-1.7398
+Pavia,pavia_university.npy,BSQ,MTF,79,11.5901,11.792,-1.7424
+Pavia,pavia_university.npy,BSQ,MTF,80,11.6401,11.8424,-1.7378
+Pavia,pavia_university.npy,BSQ,MTF,81,11.6835,11.8826,-1.7041
+Pavia,pavia_university.npy,BSQ,MTF,82,11.7101,11.9076,-1.6866
+Pavia,pavia_university.npy,BSQ,MTF,83,11.7041,11.8989,-1.6636
+Pavia,pavia_university.npy,BSQ,MTF,84,11.6466,11.8441,-1.6958
+Pavia,pavia_university.npy,BSQ,MTF,85,11.6589,11.8656,-1.7726
+Pavia,pavia_university.npy,BSQ,MTF,86,11.7034,11.9067,-1.7365
+Pavia,pavia_university.npy,BSQ,MTF,87,11.7272,11.9313,-1.7403
+Pavia,pavia_university.npy,BSQ,MTF,88,11.7316,11.9332,-1.7181
+Pavia,pavia_university.npy,BSQ,MTF,89,11.7309,11.9299,-1.6964
+Pavia,pavia_university.npy,BSQ,MTF,90,11.7328,11.9292,-1.6741
+Pavia,pavia_university.npy,BSQ,MTF,91,11.7364,11.9302,-1.6512
+Pavia,pavia_university.npy,BSQ,MTF,92,11.7314,11.9236,-1.6384
+Pavia,pavia_university.npy,BSQ,MTF,93,11.724,11.9171,-1.6467
+Pavia,pavia_university.npy,BSQ,MTF,94,11.7237,11.9113,-1.6006
+Pavia,pavia_university.npy,BSQ,MTF,95,11.7247,11.9142,-1.6168
+Pavia,pavia_university.npy,BSQ,MTF,96,11.716,11.9036,-1.6011
+Pavia,pavia_university.npy,BSQ,MTF,97,11.6983,11.8821,-1.5715
+Pavia,pavia_university.npy,BSQ,MTF,98,11.6764,11.8609,-1.5803
+Pavia,pavia_university.npy,BSQ,MTF,99,11.6664,11.8513,-1.585
+Pavia,pavia_university.npy,BSQ,MTF,100,11.6671,11.8511,-1.5764
+Pavia,pavia_university.npy,BSQ,MTF,101,11.6668,11.8523,-1.5904
+Pavia,pavia_university.npy,BSQ,MTF,102,11.6786,11.8623,-1.5731
+Pavia,pavia_university.npy,BSQ,MTF,103,11.6956,11.8796,-1.5738
+Pavia,pavia_university.npy,BIP,MTF,1,10.5761,11.5184,-8.9095
+Pavia,pavia_university.npy,BIP,MTF,2,10.5978,11.5059,-8.5691
+Pavia,pavia_university.npy,BIP,MTF,3,10.6235,11.5121,-8.3647
+Pavia,pavia_university.npy,BIP,MTF,4,10.6706,11.4753,-7.5406
+Pavia,pavia_university.npy,BIP,MTF,5,10.6897,11.4199,-6.8304
+Pavia,pavia_university.npy,BIP,MTF,6,10.6751,11.386,-6.6585
+Pavia,pavia_university.npy,BIP,MTF,7,10.6779,11.3666,-6.4497
+Pavia,pavia_university.npy,BIP,MTF,8,10.6903,11.36,-6.2645
+Pavia,pavia_university.npy,BIP,MTF,9,10.7135,11.3473,-5.9152
+Pavia,pavia_university.npy,BIP,MTF,10,10.7444,11.3391,-5.5352
+Pavia,pavia_university.npy,BIP,MTF,11,10.7794,11.3215,-5.0293
+Pavia,pavia_university.npy,BIP,MTF,12,10.7976,11.3182,-4.8219
+Pavia,pavia_university.npy,BIP,MTF,13,10.8218,11.3177,-4.5819
+Pavia,pavia_university.npy,BIP,MTF,14,10.849,11.3056,-4.2092
+Pavia,pavia_university.npy,BIP,MTF,15,10.8732,11.293,-3.8609
+Pavia,pavia_university.npy,BIP,MTF,16,10.8946,11.2823,-3.558
+Pavia,pavia_university.npy,BIP,MTF,17,10.9182,11.2697,-3.2193
+Pavia,pavia_university.npy,BIP,MTF,18,10.9374,11.2645,-2.9911
+Pavia,pavia_university.npy,BIP,MTF,19,10.9534,11.2402,-2.6183
+Pavia,pavia_university.npy,BIP,MTF,20,10.9692,11.2445,-2.5094
+Pavia,pavia_university.npy,BIP,MTF,21,10.9803,11.2576,-2.526
+Pavia,pavia_university.npy,BIP,MTF,22,10.9864,11.29,-2.7641
+Pavia,pavia_university.npy,BIP,MTF,23,10.9863,11.2948,-2.808
+Pavia,pavia_university.npy,BIP,MTF,24,10.983,11.2997,-2.884
+Pavia,pavia_university.npy,BIP,MTF,25,10.9859,11.3278,-3.1118
+Pavia,pavia_university.npy,BIP,MTF,26,10.998,11.3383,-3.0935
+Pavia,pavia_university.npy,BIP,MTF,27,10.9998,11.3033,-2.7594
+Pavia,pavia_university.npy,BIP,MTF,28,10.9976,11.257,-2.3585
+Pavia,pavia_university.npy,BIP,MTF,29,11.0003,11.2243,-2.0367
+Pavia,pavia_university.npy,BIP,MTF,30,11.0116,11.2497,-2.1621
+Pavia,pavia_university.npy,BIP,MTF,31,11.0285,11.2719,-2.2068
+Pavia,pavia_university.npy,BIP,MTF,32,11.0405,11.2265,-1.6851
+Pavia,pavia_university.npy,BIP,MTF,33,11.0551,11.1722,-1.0585
+Pavia,pavia_university.npy,BIP,MTF,34,11.0813,11.1694,-0.7948
+Pavia,pavia_university.npy,BIP,MTF,35,11.1103,11.1698,-0.536
+Pavia,pavia_university.npy,BIP,MTF,36,11.1397,11.1646,-0.2227
+Pavia,pavia_university.npy,BIP,MTF,37,11.1679,11.1515,0.1468
+Pavia,pavia_university.npy,BIP,MTF,38,11.1903,11.1317,0.5236
+Pavia,pavia_university.npy,BIP,MTF,39,11.2072,11.1059,0.9036
+Pavia,pavia_university.npy,BIP,MTF,40,11.2178,11.0767,1.2572
+Pavia,pavia_university.npy,BIP,MTF,41,11.2238,11.0402,1.6357
+Pavia,pavia_university.npy,BIP,MTF,42,11.2265,11.0135,1.8975
+Pavia,pavia_university.npy,BIP,MTF,43,11.2324,10.9928,2.1326
+Pavia,pavia_university.npy,BIP,MTF,44,11.2407,10.9828,2.2945
+Pavia,pavia_university.npy,BIP,MTF,45,11.2516,10.9999,2.2368
+Pavia,pavia_university.npy,BIP,MTF,46,11.2617,11.0151,2.1899
+Pavia,pavia_university.npy,BIP,MTF,47,11.2657,11.0015,2.3457
+Pavia,pavia_university.npy,BIP,MTF,48,11.2678,10.9822,2.5352
+Pavia,pavia_university.npy,BIP,MTF,49,11.2716,10.9663,2.7088
+Pavia,pavia_university.npy,BIP,MTF,50,11.267,10.9305,2.987
+Pavia,pavia_university.npy,BIP,MTF,51,11.2712,10.9432,2.9093
+Pavia,pavia_university.npy,BIP,MTF,52,11.2814,10.9827,2.6476
+Pavia,pavia_university.npy,BIP,MTF,53,11.2876,10.9783,2.7406
+Pavia,pavia_university.npy,BIP,MTF,54,11.2945,10.9996,2.6105
+Pavia,pavia_university.npy,BIP,MTF,55,11.2943,10.9911,2.6845
+Pavia,pavia_university.npy,BIP,MTF,56,11.2942,10.9755,2.8225
+Pavia,pavia_university.npy,BIP,MTF,57,11.2986,10.9803,2.8169
+Pavia,pavia_university.npy,BIP,MTF,58,11.3074,11.0206,2.5367
+Pavia,pavia_university.npy,BIP,MTF,59,11.3151,11.0509,2.3353
+Pavia,pavia_university.npy,BIP,MTF,60,11.3169,11.0378,2.4661
+Pavia,pavia_university.npy,BIP,MTF,61,11.3203,11.0154,2.6937
+Pavia,pavia_university.npy,BIP,MTF,62,11.3257,11.0123,2.7667
+Pavia,pavia_university.npy,BIP,MTF,63,11.3296,11.007,2.8477
+Pavia,pavia_university.npy,BIP,MTF,64,11.3278,11.0577,2.3846
+Pavia,pavia_university.npy,BIP,MTF,65,11.3176,11.1426,1.546
+Pavia,pavia_university.npy,BIP,MTF,66,11.3078,11.2394,0.6041
+Pavia,pavia_university.npy,BIP,MTF,67,11.3042,11.391,-0.7677
+Pavia,pavia_university.npy,BIP,MTF,68,11.2751,11.5077,-2.0627
+Pavia,pavia_university.npy,BIP,MTF,69,11.2215,11.6269,-3.6124
+Pavia,pavia_university.npy,BIP,MTF,70,11.1567,11.6808,-4.6981
+Pavia,pavia_university.npy,BIP,MTF,71,11.1075,11.7084,-5.4098
+Pavia,pavia_university.npy,BIP,MTF,72,11.0817,11.7382,-5.9249
+Pavia,pavia_university.npy,BIP,MTF,73,11.0874,11.7359,-5.8489
+Pavia,pavia_university.npy,BIP,MTF,74,11.1404,11.7457,-5.4339
+Pavia,pavia_university.npy,BIP,MTF,75,11.2272,11.7604,-4.7489
+Pavia,pavia_university.npy,BIP,MTF,76,11.3332,11.7929,-4.0558
+Pavia,pavia_university.npy,BIP,MTF,77,11.4346,11.8146,-3.3239
+Pavia,pavia_university.npy,BIP,MTF,78,11.5232,11.8413,-2.7598
+Pavia,pavia_university.npy,BIP,MTF,79,11.5901,11.8396,-2.1531
+Pavia,pavia_university.npy,BIP,MTF,80,11.6401,11.8368,-1.6897
+Pavia,pavia_university.npy,BIP,MTF,81,11.6835,11.862,-1.5275
+Pavia,pavia_university.npy,BIP,MTF,82,11.7101,11.8773,-1.4282
+Pavia,pavia_university.npy,BIP,MTF,83,11.7041,11.8646,-1.3706
+Pavia,pavia_university.npy,BIP,MTF,84,11.6466,11.8234,-1.5185
+Pavia,pavia_university.npy,BIP,MTF,85,11.6589,11.8621,-1.7428
+Pavia,pavia_university.npy,BIP,MTF,86,11.7034,11.8236,-1.0264
+Pavia,pavia_university.npy,BIP,MTF,87,11.7272,11.796,-0.5865
+Pavia,pavia_university.npy,BIP,MTF,88,11.7316,11.7284,0.0274
+Pavia,pavia_university.npy,BIP,MTF,89,11.7309,11.681,0.4255
+Pavia,pavia_university.npy,BIP,MTF,90,11.7328,11.6719,0.5191
+Pavia,pavia_university.npy,BIP,MTF,91,11.7364,11.7284,0.0683
+Pavia,pavia_university.npy,BIP,MTF,92,11.7314,11.672,0.5068
+Pavia,pavia_university.npy,BIP,MTF,93,11.724,11.6393,0.7226
+Pavia,pavia_university.npy,BIP,MTF,94,11.7237,11.6354,0.7528
+Pavia,pavia_university.npy,BIP,MTF,95,11.7247,11.6455,0.6755
+Pavia,pavia_university.npy,BIP,MTF,96,11.716,11.6646,0.4384
+Pavia,pavia_university.npy,BIP,MTF,97,11.6983,11.6744,0.2038
+Pavia,pavia_university.npy,BIP,MTF,98,11.6764,11.6778,-0.0117
+Pavia,pavia_university.npy,BIP,MTF,99,11.6664,11.6763,-0.0845
+Pavia,pavia_university.npy,BIP,MTF,100,11.6671,11.6528,0.1228
+Pavia,pavia_university.npy,BIP,MTF,101,11.6668,11.6628,0.0341
+Pavia,pavia_university.npy,BIP,MTF,102,11.6786,11.6687,0.085
+Pavia,pavia_university.npy,BIP,MTF,103,11.6956,11.68,0.1332
+Pavia,pavia_university.npy,3D Hilbert,MTF,1,10.5761,10.9117,-3.1724
+Pavia,pavia_university.npy,3D Hilbert,MTF,2,10.5978,10.8066,-1.971
+Pavia,pavia_university.npy,3D Hilbert,MTF,3,10.6235,10.7259,-0.9639
+Pavia,pavia_university.npy,3D Hilbert,MTF,4,10.6706,10.6613,0.0877
+Pavia,pavia_university.npy,3D Hilbert,MTF,5,10.6897,10.5923,0.9112
+Pavia,pavia_university.npy,3D Hilbert,MTF,6,10.6751,10.5463,1.2067
+Pavia,pavia_university.npy,3D Hilbert,MTF,7,10.6779,10.52,1.479
+Pavia,pavia_university.npy,3D Hilbert,MTF,8,10.6903,10.513,1.6586
+Pavia,pavia_university.npy,3D Hilbert,MTF,9,10.7135,10.4379,2.5724
+Pavia,pavia_university.npy,3D Hilbert,MTF,10,10.7444,10.4338,2.8904
+Pavia,pavia_university.npy,3D Hilbert,MTF,11,10.7794,10.4256,3.2815
+Pavia,pavia_university.npy,3D Hilbert,MTF,12,10.7976,10.4297,3.4072
+Pavia,pavia_university.npy,3D Hilbert,MTF,13,10.8218,10.4309,3.6129
+Pavia,pavia_university.npy,3D Hilbert,MTF,14,10.849,10.441,3.7603
+Pavia,pavia_university.npy,3D Hilbert,MTF,15,10.8732,10.4541,3.8545
+Pavia,pavia_university.npy,3D Hilbert,MTF,16,10.8946,10.4831,3.7774
+Pavia,pavia_university.npy,3D Hilbert,MTF,17,10.9182,10.618,2.7495
+Pavia,pavia_university.npy,3D Hilbert,MTF,18,10.9374,10.5783,3.2826
+Pavia,pavia_university.npy,3D Hilbert,MTF,19,10.9534,10.5619,3.5741
+Pavia,pavia_university.npy,3D Hilbert,MTF,20,10.9692,10.5597,3.7334
+Pavia,pavia_university.npy,3D Hilbert,MTF,21,10.9803,10.5804,3.6419
+Pavia,pavia_university.npy,3D Hilbert,MTF,22,10.9864,10.5818,3.6828
+Pavia,pavia_university.npy,3D Hilbert,MTF,23,10.9863,10.615,3.3803
+Pavia,pavia_university.npy,3D Hilbert,MTF,24,10.983,10.6676,2.8718
+Pavia,pavia_university.npy,3D Hilbert,MTF,25,10.9859,10.7013,2.5909
+Pavia,pavia_university.npy,3D Hilbert,MTF,26,10.998,10.6522,3.1445
+Pavia,pavia_university.npy,3D Hilbert,MTF,27,10.9998,10.6245,3.4115
+Pavia,pavia_university.npy,3D Hilbert,MTF,28,10.9976,10.6265,3.3743
+Pavia,pavia_university.npy,3D Hilbert,MTF,29,11.0003,10.637,3.3025
+Pavia,pavia_university.npy,3D Hilbert,MTF,30,11.0116,10.659,3.2016
+Pavia,pavia_university.npy,3D Hilbert,MTF,31,11.0285,10.7107,2.8822
+Pavia,pavia_university.npy,3D Hilbert,MTF,32,11.0405,10.7607,2.5344
+Pavia,pavia_university.npy,3D Hilbert,MTF,33,11.0551,10.7641,2.6331
+Pavia,pavia_university.npy,3D Hilbert,MTF,34,11.0813,10.7238,3.2257
+Pavia,pavia_university.npy,3D Hilbert,MTF,35,11.1103,10.7075,3.6251
+Pavia,pavia_university.npy,3D Hilbert,MTF,36,11.1397,10.711,3.8485
+Pavia,pavia_university.npy,3D Hilbert,MTF,37,11.1679,10.6935,4.2479
+Pavia,pavia_university.npy,3D Hilbert,MTF,38,11.1903,10.6939,4.4365
+Pavia,pavia_university.npy,3D Hilbert,MTF,39,11.2072,10.7016,4.5115
+Pavia,pavia_university.npy,3D Hilbert,MTF,40,11.2178,10.738,4.2765
+Pavia,pavia_university.npy,3D Hilbert,MTF,41,11.2238,10.7038,4.6327
+Pavia,pavia_university.npy,3D Hilbert,MTF,42,11.2265,10.6829,4.8422
+Pavia,pavia_university.npy,3D Hilbert,MTF,43,11.2324,10.6793,4.9236
+Pavia,pavia_university.npy,3D Hilbert,MTF,44,11.2407,10.6892,4.9069
+Pavia,pavia_university.npy,3D Hilbert,MTF,45,11.2516,10.7222,4.7049
+Pavia,pavia_university.npy,3D Hilbert,MTF,46,11.2617,10.717,4.8365
+Pavia,pavia_university.npy,3D Hilbert,MTF,47,11.2657,10.739,4.6755
+Pavia,pavia_university.npy,3D Hilbert,MTF,48,11.2678,10.7696,4.4218
+Pavia,pavia_university.npy,3D Hilbert,MTF,49,11.2716,10.7672,4.4747
+Pavia,pavia_university.npy,3D Hilbert,MTF,50,11.267,10.7459,4.6247
+Pavia,pavia_university.npy,3D Hilbert,MTF,51,11.2712,10.7388,4.7233
+Pavia,pavia_university.npy,3D Hilbert,MTF,52,11.2814,10.7542,4.6733
+Pavia,pavia_university.npy,3D Hilbert,MTF,53,11.2876,10.7348,4.8978
+Pavia,pavia_university.npy,3D Hilbert,MTF,54,11.2945,10.7289,5.0077
+Pavia,pavia_university.npy,3D Hilbert,MTF,55,11.2943,10.7431,4.8807
+Pavia,pavia_university.npy,3D Hilbert,MTF,56,11.2942,10.7553,4.7719
+Pavia,pavia_university.npy,3D Hilbert,MTF,57,11.2986,10.7722,4.6586
+Pavia,pavia_university.npy,3D Hilbert,MTF,58,11.3074,10.7493,4.9353
+Pavia,pavia_university.npy,3D Hilbert,MTF,59,11.3151,10.7428,5.0578
+Pavia,pavia_university.npy,3D Hilbert,MTF,60,11.3169,10.7565,4.9519
+Pavia,pavia_university.npy,3D Hilbert,MTF,61,11.3203,10.7841,4.7367
+Pavia,pavia_university.npy,3D Hilbert,MTF,62,11.3257,10.7818,4.8025
+Pavia,pavia_university.npy,3D Hilbert,MTF,63,11.3296,10.8188,4.5087
+Pavia,pavia_university.npy,3D Hilbert,MTF,64,11.3278,10.8519,4.2018
+Pavia,pavia_university.npy,3D Hilbert,MTF,65,11.3176,11.5989,-2.4855
+Pavia,pavia_university.npy,3D Hilbert,MTF,66,11.3078,11.5231,-1.9046
+Pavia,pavia_university.npy,3D Hilbert,MTF,67,11.3042,11.4917,-1.6588
+Pavia,pavia_university.npy,3D Hilbert,MTF,68,11.2751,11.4691,-1.7201
+Pavia,pavia_university.npy,3D Hilbert,MTF,69,11.2215,11.4611,-2.1348
+Pavia,pavia_university.npy,3D Hilbert,MTF,70,11.1567,11.4308,-2.4565
+Pavia,pavia_university.npy,3D Hilbert,MTF,71,11.1075,11.4211,-2.8235
+Pavia,pavia_university.npy,3D Hilbert,MTF,72,11.0817,11.4348,-3.1868
+Pavia,pavia_university.npy,3D Hilbert,MTF,73,11.0874,11.444,-3.2166
+Pavia,pavia_university.npy,3D Hilbert,MTF,74,11.1404,11.4127,-2.4442
+Pavia,pavia_university.npy,3D Hilbert,MTF,75,11.2272,11.4251,-1.7628
+Pavia,pavia_university.npy,3D Hilbert,MTF,76,11.3332,11.4613,-1.1302
+Pavia,pavia_university.npy,3D Hilbert,MTF,77,11.4346,11.4963,-0.5404
+Pavia,pavia_university.npy,3D Hilbert,MTF,78,11.5232,11.5459,-0.1968
+Pavia,pavia_university.npy,3D Hilbert,MTF,79,11.5901,11.59,0.0006
+Pavia,pavia_university.npy,3D Hilbert,MTF,80,11.6401,11.6485,-0.0723
+Pavia,pavia_university.npy,3D Hilbert,MTF,81,11.6835,11.4661,1.8605
+Pavia,pavia_university.npy,3D Hilbert,MTF,82,11.7101,11.4652,2.0907
+Pavia,pavia_university.npy,3D Hilbert,MTF,83,11.7041,11.48,1.9152
+Pavia,pavia_university.npy,3D Hilbert,MTF,84,11.6466,11.4423,1.7541
+Pavia,pavia_university.npy,3D Hilbert,MTF,85,11.6589,11.4453,1.8318
+Pavia,pavia_university.npy,3D Hilbert,MTF,86,11.7034,11.4443,2.2146
+Pavia,pavia_university.npy,3D Hilbert,MTF,87,11.7272,11.4237,2.5886
+Pavia,pavia_university.npy,3D Hilbert,MTF,88,11.7316,11.4289,2.5803
+Pavia,pavia_university.npy,3D Hilbert,MTF,89,11.7309,11.4031,2.7948
+Pavia,pavia_university.npy,3D Hilbert,MTF,90,11.7328,11.3861,2.9551
+Pavia,pavia_university.npy,3D Hilbert,MTF,91,11.7364,11.3957,2.903
+Pavia,pavia_university.npy,3D Hilbert,MTF,92,11.7314,11.3843,2.959
+Pavia,pavia_university.npy,3D Hilbert,MTF,93,11.724,11.3919,2.8333
+Pavia,pavia_university.npy,3D Hilbert,MTF,94,11.7237,11.384,2.897
+Pavia,pavia_university.npy,3D Hilbert,MTF,95,11.7247,11.4088,2.6942
+Pavia,pavia_university.npy,3D Hilbert,MTF,96,11.716,11.4253,2.4808
+Pavia,pavia_university.npy,3D Hilbert,MTF,97,11.6983,11.4859,1.8157
+Pavia,pavia_university.npy,3D Hilbert,MTF,98,11.6764,11.4531,1.912
+Pavia,pavia_university.npy,3D Hilbert,MTF,99,11.6664,11.4394,1.946
+Pavia,pavia_university.npy,3D Hilbert,MTF,100,11.6671,11.4372,1.9707
+Pavia,pavia_university.npy,3D Hilbert,MTF,101,11.6668,11.4634,1.7431
+Pavia,pavia_university.npy,3D Hilbert,MTF,102,11.6786,11.4678,1.8049
+Pavia,pavia_university.npy,3D Hilbert,MTF,103,11.6956,11.5092,1.5939

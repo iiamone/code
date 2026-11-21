@@ -1,0 +1,511 @@
+dataset,file,linearisation,algorithm,position,cum
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,1,0.00843
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,2,0.01176
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,4,0.01701
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,8,0.02497
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,16,0.03636
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,32,0.05117
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,64,0.06804
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,128,0.08767
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,256,0.113
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,512,0.15222
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,1024,0.22056
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,2048,0.37271
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,4096,0.5269
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,8192,0.70402
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,16384,0.87359
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,32768,0.973
+MS-mosaic,scene01_position01_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,1,0.00016
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,2,0.00175
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,4,0.00272
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,8,0.00358
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,16,0.01168
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,32,0.01758
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,64,0.02785
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,128,0.04528
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,256,0.07284
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,512,0.1138
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,1024,0.17327
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,2048,0.25993
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,4096,0.39128
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,8192,0.57877
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,16384,0.81144
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,32768,0.96477
+MS-mosaic,scene01_position01_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,1,0.00587
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,2,0.0073
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,4,0.01067
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,8,0.01597
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,16,0.02238
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,32,0.0323
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,64,0.04854
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,128,0.07134
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,256,0.10678
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,512,0.15484
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,1024,0.22348
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,2048,0.3351
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,4096,0.4854
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,8192,0.67218
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,16384,0.8563
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,32768,0.97017
+MS-mosaic,scene01_position01_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,1,0.00672
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,2,0.01016
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,4,0.01566
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,8,0.02428
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,16,0.03715
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,32,0.05508
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,64,0.07808
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,128,0.10531
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,256,0.13114
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,512,0.15805
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,1024,0.21287
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,2048,0.3784
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,4096,0.52625
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,8192,0.69622
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,16384,0.8685
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,32768,0.97347
+MS-mosaic,scene04_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,1,4e-05
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,2,0.0004
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,4,0.00057
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,8,0.00113
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,16,0.00841
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,32,0.01347
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,64,0.02212
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,128,0.0368
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,256,0.06124
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,512,0.09972
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,1024,0.1572
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,2048,0.23972
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,4096,0.3527
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,8192,0.51681
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,16384,0.74812
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,32768,0.94022
+MS-mosaic,scene04_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,1,0.00446
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,2,0.00577
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,4,0.00877
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,8,0.01363
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,16,0.01964
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,32,0.02875
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,64,0.04315
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,128,0.06356
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,256,0.09599
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,512,0.13954
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.19983
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.31148
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.45612
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.63314
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.81551
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.95305
+MS-mosaic,scene04_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,1,0.00512
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,2,0.00814
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,4,0.01298
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,8,0.02032
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,16,0.0309
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,32,0.04502
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,64,0.06236
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,128,0.08324
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,256,0.10991
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,512,0.14896
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,1024,0.21596
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,2048,0.36951
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,4096,0.52438
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,8192,0.69998
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,16384,0.86583
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,32768,0.96672
+MS-mosaic,scene05_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,1,6e-05
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,2,0.00032
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,4,0.00053
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,8,0.00096
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,16,0.00657
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,32,0.01097
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,64,0.01848
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,128,0.03092
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,256,0.05154
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,512,0.08459
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,1024,0.13724
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,2048,0.22121
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,4096,0.35571
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,8192,0.54622
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,16384,0.75769
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,32768,0.93276
+MS-mosaic,scene05_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,1,0.0034
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,2,0.00454
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,4,0.00711
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,8,0.0113
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,16,0.01653
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,32,0.02438
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,64,0.03657
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,128,0.05303
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,256,0.08014
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,512,0.11934
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.17769
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.28282
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.42849
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.61064
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.79661
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.93886
+MS-mosaic,scene05_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,1,0.01054
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,2,0.01433
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,4,0.02014
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,8,0.02863
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,16,0.04063
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,32,0.05609
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,64,0.07306
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,128,0.09113
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,256,0.11176
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,512,0.14108
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,1024,0.19527
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,2048,0.34674
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,4096,0.49151
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,8192,0.65615
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,16384,0.8362
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,32768,0.95871
+MS-mosaic,scene06_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,1,8e-05
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,2,0.00135
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,4,0.00161
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,8,0.00223
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,16,0.01268
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,32,0.01845
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,64,0.02808
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,128,0.0439
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,256,0.07006
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,512,0.11079
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,1024,0.17089
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,2048,0.25655
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,4096,0.37583
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,8192,0.54598
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,16384,0.76363
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,32768,0.94663
+MS-mosaic,scene06_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,1,0.00748
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,2,0.00903
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,4,0.01273
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,8,0.01876
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,16,0.02601
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,32,0.03706
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,64,0.05436
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,128,0.07676
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,256,0.11066
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,512,0.15962
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.22956
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.34519
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.48936
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.65264
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.81895
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.95213
+MS-mosaic,scene06_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,1,0.02356
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,2,0.03046
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,4,0.04209
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,8,0.06077
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,16,0.08901
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,32,0.12639
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,64,0.16669
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,128,0.20969
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,256,0.26044
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,512,0.31988
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,1024,0.41949
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,2048,0.59466
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,4096,0.74572
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,8192,0.88597
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,16384,0.97311
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,32768,0.99965
+MS-mosaic,scene07_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,1,0.00017
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,2,0.00824
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,4,0.00916
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,8,0.01076
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,16,0.02897
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,32,0.04086
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,64,0.06208
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,128,0.09943
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,256,0.16111
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,512,0.25234
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,1024,0.36841
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,2048,0.50667
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,4096,0.6524
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,8192,0.82087
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,16384,0.9553
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,32768,0.9997
+MS-mosaic,scene07_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,1,0.01628
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,2,0.01912
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,4,0.02608
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,8,0.03726
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,16,0.0505
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,32,0.07074
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,64,0.1046
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,128,0.14954
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,256,0.21922
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,512,0.31205
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.43528
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.59121
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.74019
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.87162
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.96536
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.99968
+MS-mosaic,scene07_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,1,0.00946
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,2,0.01303
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,4,0.01874
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,8,0.02763
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,16,0.04055
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,32,0.05749
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,64,0.07787
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,128,0.1012
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,256,0.12889
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,512,0.17052
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,1024,0.24129
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,2048,0.41308
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,4096,0.57012
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,8192,0.74551
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,16384,0.9034
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,32768,0.98727
+MS-mosaic,scene09_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,1,4e-05
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,2,0.00126
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,4,0.00151
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,8,0.00233
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,16,0.01189
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,32,0.01773
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,64,0.02802
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,128,0.04612
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,256,0.07652
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,512,0.12466
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,1024,0.19652
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,2048,0.29347
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,4096,0.43238
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,8192,0.63616
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,16384,0.86206
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,32768,0.9831
+MS-mosaic,scene09_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,1,0.00666
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,2,0.00813
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,4,0.01148
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,8,0.01701
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,16,0.02385
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,32,0.03445
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,64,0.05097
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,128,0.0742
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,256,0.11311
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,512,0.16903
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.2518
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.38014
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.53933
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.72467
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.89295
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.98397
+MS-mosaic,scene09_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,1,0.00588
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,2,0.01001
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,4,0.01608
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,8,0.02417
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,16,0.03385
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,32,0.04468
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,64,0.05704
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,128,0.07147
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,256,0.09353
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,512,0.12762
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,1024,0.19203
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,2048,0.33468
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,4096,0.47924
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,8192,0.681
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,16384,0.87005
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,32768,0.97603
+MS-mosaic,scene11_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,1,1e-05
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,2,7e-05
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,4,0.00026
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,8,0.0005
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,16,0.00688
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,32,0.01198
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,64,0.01995
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,128,0.03181
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,256,0.04901
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,512,0.07378
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,1024,0.11173
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,2048,0.17369
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,4096,0.28352
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,8192,0.46545
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,16384,0.73537
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,32768,0.95148
+MS-mosaic,scene11_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,1,0.00379
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,2,0.00543
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,4,0.00897
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,8,0.01488
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,16,0.02208
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,32,0.0319
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,64,0.04776
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,128,0.06722
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,256,0.09596
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,512,0.13443
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.18442
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.28161
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.41329
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.58587
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.79026
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.95676
+MS-mosaic,scene11_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,1,0.0075
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,2,0.01365
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,4,0.02445
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,8,0.04288
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,16,0.07239
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,32,0.11151
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,64,0.14924
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,128,0.18245
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,256,0.21282
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,512,0.24257
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,1024,0.30331
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,2048,0.50412
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,4096,0.66488
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,8192,0.84951
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,16384,0.95913
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,32768,0.99624
+MS-mosaic,scene12_position06_view01_ms.npy,BSQ,MTF,65536,1.0
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,1,0.0
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,2,8e-05
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,4,0.00012
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,8,0.00034
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,16,0.00817
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,32,0.0149
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,64,0.02672
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,128,0.0468
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,256,0.08027
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,512,0.12865
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,1024,0.18675
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,2048,0.25636
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,4096,0.35287
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,8192,0.50023
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,16384,0.76451
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,32768,0.97722
+MS-mosaic,scene12_position06_view01_ms.npy,BIP,MTF,65536,1.0
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,1,0.005
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,2,0.00727
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,4,0.01222
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,8,0.02093
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,16,0.03244
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,32,0.04847
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,64,0.07533
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,128,0.1087
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,256,0.15456
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,512,0.21556
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,1024,0.28643
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,2048,0.42656
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,4096,0.58903
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,8192,0.75346
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,16384,0.8959
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,32768,0.98649
+MS-mosaic,scene12_position06_view01_ms.npy,3D Hilbert,MTF,65536,1.0
+CAVE,glass_tiles_ms.npy,BSQ,MTF,1,0.00153
+CAVE,glass_tiles_ms.npy,BSQ,MTF,2,0.00278
+CAVE,glass_tiles_ms.npy,BSQ,MTF,4,0.0052
+CAVE,glass_tiles_ms.npy,BSQ,MTF,8,0.00919
+CAVE,glass_tiles_ms.npy,BSQ,MTF,16,0.01604
+CAVE,glass_tiles_ms.npy,BSQ,MTF,32,0.02624
+CAVE,glass_tiles_ms.npy,BSQ,MTF,64,0.0402
+CAVE,glass_tiles_ms.npy,BSQ,MTF,128,0.06179
+CAVE,glass_tiles_ms.npy,BSQ,MTF,256,0.09266
+CAVE,glass_tiles_ms.npy,BSQ,MTF,512,0.18993
+CAVE,glass_tiles_ms.npy,BSQ,MTF,1024,0.32128
+CAVE,glass_tiles_ms.npy,BSQ,MTF,2048,0.45166
+CAVE,glass_tiles_ms.npy,BSQ,MTF,4096,0.57728
+CAVE,glass_tiles_ms.npy,BSQ,MTF,8192,0.69811
+CAVE,glass_tiles_ms.npy,BSQ,MTF,16384,0.82368
+CAVE,glass_tiles_ms.npy,BSQ,MTF,32768,0.96551
+CAVE,glass_tiles_ms.npy,BSQ,MTF,65536,1.0
+CAVE,glass_tiles_ms.npy,BIP,MTF,1,0.00223
+CAVE,glass_tiles_ms.npy,BIP,MTF,2,0.00373
+CAVE,glass_tiles_ms.npy,BIP,MTF,4,0.00598
+CAVE,glass_tiles_ms.npy,BIP,MTF,8,0.00844
+CAVE,glass_tiles_ms.npy,BIP,MTF,16,0.01143
+CAVE,glass_tiles_ms.npy,BIP,MTF,32,0.0201
+CAVE,glass_tiles_ms.npy,BIP,MTF,64,0.03277
+CAVE,glass_tiles_ms.npy,BIP,MTF,128,0.05581
+CAVE,glass_tiles_ms.npy,BIP,MTF,256,0.09601
+CAVE,glass_tiles_ms.npy,BIP,MTF,512,0.16637
+CAVE,glass_tiles_ms.npy,BIP,MTF,1024,0.27185
+CAVE,glass_tiles_ms.npy,BIP,MTF,2048,0.38465
+CAVE,glass_tiles_ms.npy,BIP,MTF,4096,0.49267
+CAVE,glass_tiles_ms.npy,BIP,MTF,8192,0.61815
+CAVE,glass_tiles_ms.npy,BIP,MTF,16384,0.79889
+CAVE,glass_tiles_ms.npy,BIP,MTF,32768,0.96727
+CAVE,glass_tiles_ms.npy,BIP,MTF,65536,1.0
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,1,0.00194
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,2,0.00307
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,4,0.00559
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,8,0.00989
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,16,0.01695
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,32,0.02932
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,64,0.05064
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,128,0.08362
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,256,0.14028
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,512,0.23089
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,1024,0.3442
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,2048,0.49111
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,4096,0.61687
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,8192,0.71417
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,16384,0.8409
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,32768,0.96796
+CAVE,glass_tiles_ms.npy,3D Hilbert,MTF,65536,1.0
+Pavia,pavia_university.npy,BSQ,MTF,1,0.00356
+Pavia,pavia_university.npy,BSQ,MTF,2,0.00588
+Pavia,pavia_university.npy,BSQ,MTF,4,0.00934
+Pavia,pavia_university.npy,BSQ,MTF,8,0.01423
+Pavia,pavia_university.npy,BSQ,MTF,16,0.02119
+Pavia,pavia_university.npy,BSQ,MTF,32,0.03214
+Pavia,pavia_university.npy,BSQ,MTF,64,0.05004
+Pavia,pavia_university.npy,BSQ,MTF,128,0.08245
+Pavia,pavia_university.npy,BSQ,MTF,256,0.14697
+Pavia,pavia_university.npy,BSQ,MTF,512,0.2992
+Pavia,pavia_university.npy,BSQ,MTF,1024,0.54948
+Pavia,pavia_university.npy,BSQ,MTF,2048,0.8431
+Pavia,pavia_university.npy,BSQ,MTF,4096,0.98633
+Pavia,pavia_university.npy,BSQ,MTF,8192,1.0
+Pavia,pavia_university.npy,BSQ,MTF,16384,1.0
+Pavia,pavia_university.npy,BSQ,MTF,32768,1.0
+Pavia,pavia_university.npy,BSQ,MTF,65536,1.0
+Pavia,pavia_university.npy,BIP,MTF,1,0.01534
+Pavia,pavia_university.npy,BIP,MTF,2,0.024
+Pavia,pavia_university.npy,BIP,MTF,4,0.03596
+Pavia,pavia_university.npy,BIP,MTF,8,0.05151
+Pavia,pavia_university.npy,BIP,MTF,16,0.0681
+Pavia,pavia_university.npy,BIP,MTF,32,0.08142
+Pavia,pavia_university.npy,BIP,MTF,64,0.09906
+Pavia,pavia_university.npy,BIP,MTF,128,0.17734
+Pavia,pavia_university.npy,BIP,MTF,256,0.26088
+Pavia,pavia_university.npy,BIP,MTF,512,0.38202
+Pavia,pavia_university.npy,BIP,MTF,1024,0.53965
+Pavia,pavia_university.npy,BIP,MTF,2048,0.77447
+Pavia,pavia_university.npy,BIP,MTF,4096,0.98224
+Pavia,pavia_university.npy,BIP,MTF,8192,1.0
+Pavia,pavia_university.npy,BIP,MTF,16384,1.0
+Pavia,pavia_university.npy,BIP,MTF,32768,1.0
+Pavia,pavia_university.npy,BIP,MTF,65536,1.0
+Pavia,pavia_university.npy,3D Hilbert,MTF,1,0.00751
+Pavia,pavia_university.npy,3D Hilbert,MTF,2,0.01095
+Pavia,pavia_university.npy,3D Hilbert,MTF,4,0.01897
+Pavia,pavia_university.npy,3D Hilbert,MTF,8,0.03263
+Pavia,pavia_university.npy,3D Hilbert,MTF,16,0.05261
+Pavia,pavia_university.npy,3D Hilbert,MTF,32,0.08733
+Pavia,pavia_university.npy,3D Hilbert,MTF,64,0.14574
+Pavia,pavia_university.npy,3D Hilbert,MTF,128,0.2309
+Pavia,pavia_university.npy,3D Hilbert,MTF,256,0.36315
+Pavia,pavia_university.npy,3D Hilbert,MTF,512,0.52929
+Pavia,pavia_university.npy,3D Hilbert,MTF,1024,0.71343
+Pavia,pavia_university.npy,3D Hilbert,MTF,2048,0.88923
+Pavia,pavia_university.npy,3D Hilbert,MTF,4096,0.98696
+Pavia,pavia_university.npy,3D Hilbert,MTF,8192,1.0
+Pavia,pavia_university.npy,3D Hilbert,MTF,16384,1.0
+Pavia,pavia_university.npy,3D Hilbert,MTF,32768,1.0
+Pavia,pavia_university.npy,3D Hilbert,MTF,65536,1.0

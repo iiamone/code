@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Multispectral Lossless Compression · Results Dashboard | EECS 6111</title>
+<link rel="stylesheet" href="./style.css?v=4" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <div class="logo">◈</div>
+      <div>
+        <h1>Multispectral Lossless Compression · Results Dashboard</h1>
+        <p class="sub" id="subtitle">EECS 6111 · 3 datasets × 3 linearisations × 5 algorithms</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="pill" id="statusPill"><span class="dot"></span><span id="statusText">measured data</span></span>
+      <button class="btn" id="resetBtn">Reset filters</button>
+    </div>
+  </header>
+
+  <nav class="ds-tabs" id="dsTabs"></nav>
+
+  <section class="kpis">
+    <div class="kpi" id="kpi-hit">
+      <div class="kpi-label"><span class="mnum">①</span>Locality · top-5% hit rate</div>
+      <div class="kpi-value"><span id="kpiHit">—</span></div>
+      <div class="kpi-sub" id="kpiHitSub">top-10% hit rate — · mean position —</div>
+    </div>
+    <div class="kpi" id="kpi-cost">
+      <div class="kpi-label"><span class="mnum">②</span>Average log₂ access cost</div>
+      <div class="kpi-value"><span id="kpiCost">—</span><span class="unit">bit</span></div>
+      <div class="kpi-sub" id="kpiCostSub">mean of log₂(rank+1)</div>
+    </div>
+    <div class="kpi" id="kpi-ratio">
+      <div class="kpi-label"><span class="mnum">③</span>Compression · ratio</div>
+      <div class="kpi-value"><span id="kpiRatio">—</span><span class="unit">×</span></div>
+      <div class="kpi-sub" id="kpiRatioSub">compressed —</div>
+    </div>
+    <div class="kpi" id="kpi-time">
+      <div class="kpi-label"><span class="mnum">④</span>Execution time</div>
+      <div class="kpi-value"><span id="kpiTime">—</span><span class="unit">s</span></div>
+      <div class="kpi-sub" id="kpiTimeSub">—</div>
+    </div>
+  </section>
+
+  <section class="grid">
+
+    <article class="card span7" data-card="1">
+      <div class="card-head">
+        <h2><span class="num">①</span>Compression performance</h2>
+        <span class="hint">dashed = Baseline 1.134× · click a bar to filter</span>
+      </div>
+      <div class="chart" id="chart1"></div>
+    </article>
+
+    <article class="card span5" data-card="2">
+      <div class="card-head">
+        <h2><span class="num">②</span>Time × compression ratio</h2>
+        <div class="seg" id="ySeg">
+          <button class="on" data-y="time">Time</button>
+          <button data-y="cost">Access cost</button>
+        </div>
+      </div>
+      <div class="chart" id="chart2"></div>
+    </article>
+
+    <article class="card span6" data-card="3">
+      <div class="card-head">
+        <h2><span class="num">③</span>List hit rate · locality</h2>
+        <span class="hint">click a curve → focus that linearisation</span>
+      </div>
+      <div class="chart" id="chart3"></div>
+    </article>
+
+    <article class="card span6" data-card="4">
+      <div class="card-head">
+        <h2><span class="num">④</span>Band-wise gain</h2>
+        <span class="hint">per-band gain over Baseline</span>
+      </div>
+      <div class="chart" id="chart4"></div>
+    </article>
+
+    <article class="card span12" data-card="5">
+      <div class="card-head">
+        <h2><span class="num">⑤</span>All metrics</h2>
+        <span class="hint">click a row to filter · click a header to sort</span>
+      </div>
+      <div class="table-wrap">
+        <table id="metricTable">
+          <thead>
+            <tr>
+              <th>Linearisation</th>
+              <th>Algorithm</th>
+              <th data-sort="ratio" class="num-col">Ratio</th>
+              <th data-sort="bytes" class="num-col">Compressed size</th>
+              <th data-sort="time_s" class="num-col">Execution time</th>
+              <th data-sort="logcost" class="num-col">Mean log₂ cost</th>
+              <th data-sort="hit5" class="num-col">Top-5% hit rate</th>
+              <th data-sort="hit10" class="num-col">Top-10% hit rate</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          </table>
+        </div>
+        <div class='table-note'>Compressed size is shown as 1 MB = 10⁶ bytes; hover a cell for exact bytes / KB. Rows faster than 1 s are shown in ms.</div>
+    </article>
+
+    <article class="card span12" data-card="6">
+      <div class="card-head">
+        <h2><span class="num">⑥</span>Methodology notes</h2>
+      </div>
+      <ol class="notes">
+        <li><b>Timestamp is a distinct rule.</b> The first request leaves an item in place; later requests move it only in front of the first item that was requested at most once since its previous access.
+          <span class="ev" id="evTs">—</span></li>
+        <li><b>Baseline caveat.</b> The Baseline uses one global frequency table; because the bands differ greatly in scale, a per-band entropy coder would raise the baseline by about 3.5%.
+          <span class="ev" id="evBase">—</span></li>
+        <li><b>The cost of 3D Hilbert.</b> The 3D curve folds in a spectral axis whose values almost never repeat exactly, which breaks spatial continuity and lowers the hit rate.
+          <span class="ev" id="evHil">—</span></li>
+        <li><b>MTFE moves only on every second request.</b> The 2nd, 4th, 6th, ... request to an item moves it to the front; the 1st, 3rd, 5th, ... leave it in place. That halves the number of moves and the encode time, at a cost of 0.2%–0.4% in ratio on most configurations (Pavia/BIP and Pavia/3D lose 1.1% and 0.8%).
+          <span class="ev">MS-mosaic 1.166 vs 1.168, CAVE 1.144 vs 1.144, Pavia 1.387 vs 1.385 (MTFE vs MTF, BSQ linearisation).</span></li>
+      </ol>
+
+      <div class="penalty-cap">Spectral penalty = spectral ΔH − spatial ΔH (positive means crossing a band costs more than crossing a pixel)</div>
+      <table class="penalty">
+        <thead>
+          <tr>
+            <th>Dataset</th><th>Bands</th><th>Spatial ΔH</th><th>Spectral ΔH</th><th>Spectral penalty</th><th>3D vs BSQ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>MS-mosaic</td><td>16</td><td>11.07 bit</td><td>15.38 bit</td><td class="bad">+4.32 bit</td><td class="bad">−2.5%</td></tr>
+          <tr><td>CAVE</td><td>31</td><td>11.72 bit</td><td>11.48 bit</td><td class="good">−0.25 bit</td><td class="good">+1.2%</td></tr>
+          <tr><td>Pavia</td><td>103</td><td>9.92 bit</td><td>7.36 bit</td><td class="good">−2.56 bit</td><td class="good">+4.5%</td></tr>
+        </tbody>
+      </table>
+    </article>
+
+  </section>
+
+  <section class="conclusion card" data-card="0">
+    <div class="conclusion-head">
+      <h2>Conclusion</h2>
+      <span class="chip empty" id="selChip">no selection · global conclusion</span>
+    </div>
+    <div id="conclusionBody"></div>
+  </section>
+
+  <section class="law">
+    <div class="law-label">Global conclusion</div>
+    <p>No linearisation is universally best. Whether 3D spatial-spectral locality helps depends on the dataset's <b>spectral penalty</b>:
+      at <span class="bad">+4.32 bit</span> 3D trails BSQ by <span class="bad">2.5%</span>,
+      while at <span class="good">−2.56 bit</span> 3D leads by <span class="good">4.5%</span>.</p>
+  </section>
+
+  <div class="foot">
+    <span id="footNote">10 cubes × 15 configurations = 150 runs</span>
+  </div>
+
+</div>
+
+<script src="./assets/echarts.min.js"></script>
+<script src="./data.js?v=4"></script>
+<script src="./app.js?v=4"></script>
+</body>
+</html>
+
+
+
+
+
