@@ -508,7 +508,7 @@
 
     var items = [];
     items.push("<li><b>List update buys only " + gain.toFixed(1) + "% in ratio</b>: best " + best.lin + " × " + best.alg +
-      " ratio <span class='hl'>" + best.ratio.toFixed(3) + "×</span>（" + fmtMB(best.bytes) + " MB), direct entropy coding <span class='hl'>" +
+      " ratio <span class='hl'>" + best.ratio.toFixed(3) + "×</span> (" + fmtMB(best.bytes) + " MB), direct entropy coding <span class='hl'>" +
       base.ratio.toFixed(3) + "×</span>. Order-0 entropy is about <span class='hl'>" + h0.toFixed(1) +
       " / 16 bit</span>, so the headroom of pure symbol statistics is limited; list update can only squeeze a few more points out of it.</li>");
 
@@ -516,34 +516,34 @@
       var d = (hil.ratio / bsq.ratio - 1) * 100;
       var why = d < 0
         ? "Spectral ΔH is far above spatial ΔH here, so folding in a spectral axis whose values almost never repeat exactly breaks spatial continuity and lowers the hit rate."
-        : "The spectral axis is strongly correlated here (spectral ΔH below spatial ΔH), so the 3D curve also exploits spectral neighbourhoods and overtakes BSQ.";
+        : "Spectral ΔH is below spatial ΔH here, so crossing a band is cheaper than crossing a pixel and the 3D curve also exploits spectral neighbourhoods and overtakes BSQ.";
       items.push("<li><b>3D locality is a " + (d < 0 ? "negative" : "positive") + " effect on this dataset</b>: 3D Hilbert ratio <span class='" +
-        (d < 0 ? "warn" : "good") + "'>" + hil.ratio.toFixed(4) + "×</span>，BSQ <span class='hl'>" +
-        bsq.ratio.toFixed(4) + "×</span>（" + pct(d) + "）。" + why + "</li>");
+        (d < 0 ? "warn" : "good") + "'>" + hil.ratio.toFixed(4) + "×</span>, BSQ <span class='hl'>" +
+        bsq.ratio.toFixed(4) + "×</span> (" + pct(d) + "). " + why + "</li>");
     }
     if (bip && base) {
       var db = (bip.ratio / base.ratio - 1) * 100;
       items.push("<li><b>BIP " + (db < 0 ? "below Baseline" : "slightly above Baseline") + "</b>: <span class='" +
         (db < 0 ? "warn" : "good") + "'>" + bip.ratio.toFixed(4) + "×</span> vs " +
-        base.ratio.toFixed(4) + "×（" + pct(db) + "）。" +
+        base.ratio.toFixed(4) + "× (" + pct(db) + "). " +
         (db < 0 ? "Pixel interleaving puts adjacent symbols from bands of very different scale, which breaks locality."
-                : "When bands are strongly correlated, interleaving no longer breaks locality and BIP benefits too.") + "</li>");
+                : "When the spectral penalty is negative (crossing a band is cheaper than crossing a pixel), interleaving no longer breaks locality and BIP benefits too.") + "</li>");
     }
     if (bsq) {
       items.push("<li><b>Locality</b>: BSQ top-5% hit rate <span class='good'>" + (bsq.hit5 * 100).toFixed(1) +
-        "%</span>、top-10% " + (bsq.hit10 * 100).toFixed(1) + "%, mean list position " + bsq.rank.toLocaleString() +
+        "%</span>, top-10% " + (bsq.hit10 * 100).toFixed(1) + "%, mean list position " + bsq.rank.toLocaleString() +
         (bsq.hit5 > 0.9
-          ? " — the hit rate is near saturation; MTF's gain is limited by symbol entropy, not by locality."
+          ? " — the hit rate is near saturation and the rank entropy is already close to the symbol entropy, so the remaining gain is small."
           : " — requests are still spread through the middle of the list, which is exactly why the gain is only " + ((bsq.ratio / base.ratio - 1) * 100).toFixed(1) + "%.") + "</li>");
 
       var speed = bsq.time_s / base.time_s;
       var bsqGain = (bsq.ratio / base.ratio - 1) * 100;
       items.push("<li><b>The Baseline is undervalued</b>: one histogram pass (" +
         (base.time_s < 1 ? (base.time_s * 1000).toFixed(0) + " ms" : base.time_s.toFixed(2) + " s") +
-        ") already gives " + base.ratio.toFixed(3) + "×；" +
+        ") already gives " + base.ratio.toFixed(3) + "×; " +
         (bsq.ratio < base.ratio
-          ? "BSQ×MTF only reaches <span class='warn'>" + bsq.ratio.toFixed(4) + "×</span>, below the Baseline."
-          : "switching to BSQ×MTF costs <span class='hl'>" + Math.round(speed) + "×</span> the transform time for only " + bsqGain.toFixed(1) + "%。") +
+          ? "BSQ×MTF only reaches <span class='warn'>" + bsq.ratio.toFixed(4) + "×</span>, below the Baseline. "
+          : "switching to BSQ×MTF costs <span class='hl'>" + Math.round(speed) + "×</span> the transform time for only " + bsqGain.toFixed(1) + "%. ") +
         "Note: both timings cover only symbol/index-stream generation; entropy coding is not included, so the end-to-end gap is smaller than this factor.</li>");
     }
     return "<ul>" + items.join("") + "</ul>";
@@ -553,22 +553,26 @@
     var base = BASE || c;
     var gain = (c.ratio / base.ratio - 1) * 100;
     var parts = [];
-    parts.push("<li><b>" + c.lin + " × " + c.alg + "</b>：" +
-      "ratio <span class='hl'>" + c.ratio.toFixed(4) + "×</span>，" +
-      "compressed <span class='hl'>" + fmtMB(c.bytes) + " MB</span> (raw " + fmtMB(D.meta.raw_bytes) + " MB），" +
-      "vs direct entropy coding <span class='" + (gain >= 0 ? "good" : "warn") + "'>" + pct(gain) + "</span>。</li>");
+    parts.push("<li><b>" + c.lin + " × " + c.alg + "</b>: " +
+      "ratio <span class='hl'>" + c.ratio.toFixed(4) + "×</span>, " +
+      "compressed <span class='hl'>" + fmtMB(c.bytes) + " MB</span> (raw " + fmtMB(D.meta.raw_bytes) + " MB), " +
+      "vs direct entropy coding <span class='" + (gain >= 0 ? "good" : "warn") + "'>" + pct(gain) + "</span>.</li>");
     parts.push("<li>execution time <span class='hl'>" + c.time_s + " s</span>" +
-      (c.time_s > 1 ? " (about " + Math.round(c.time_s / (base.time_s || 1)) + "× slower than Baseline）" : "") + "；" +
+      (c.time_s > 1 ? " (about " + Math.round(c.time_s / (base.time_s || 1)) + "× slower than Baseline)" : "") + "; " +
       (c.hit5 != null
         ? "top-5% hit rate <span class='good'>" + (c.hit5 * 100).toFixed(1) + "%</span>, mean list position <span class='hl'>" +
-          c.rank.toLocaleString() + "</span>, mean log₂ access cost <span class='hl'>" + c.logcost + "</span>。"
+          c.rank.toLocaleString() + "</span>, mean log₂ access cost <span class='hl'>" + c.logcost + "</span>."
         : "no list metrics for this configuration (the Baseline does not update a list).") + "</li>");
+    var vsBase = (c.ratio / base.ratio - 1) * 100;
+    var relTxt = Math.abs(vsBase) < 0.005
+      ? "it matches the Baseline to two decimals"
+      : "it is " + (vsBase >= 0 ? "above" : "below") + " the Baseline by " + Math.abs(vsBase).toFixed(2) + "%";
     if (c.lin === "3D Hilbert") {
-      parts.push("<li>Note: the 3D curve folds the spectral axis into the traversal while the bands here rarely take the same value; this cell is the most counter-intuitive result in the matrix.</li>");
+      parts.push("<li>Note: the 3D curve folds the spectral axis into the traversal; here " + relTxt + ".</li>");
     } else if (c.lin === "BIP") {
-      parts.push("<li>Note: BIP puts adjacent symbols from different bands, pushing MTF ranks up, so its ratio falls below the Baseline.</li>");
+      parts.push("<li>Note: BIP places adjacent symbols from different bands; here " + relTxt + ".</li>");
     } else if (c.lin === "BSQ") {
-      parts.push("<li>Note: BSQ preserves spatial continuity and is the only linearisation that consistently beats the Baseline.</li>");
+      parts.push("<li>Note: BSQ preserves spatial continuity; here " + relTxt + ".</li>");
     }
     return "<ul>" + parts.join("") + "</ul>";
   }
@@ -711,14 +715,14 @@
   }
   var evBase = document.getElementById("evBase");
     if (evBase) {
-      evBase.innerHTML = "Measured (main dataset): global H₀ = <em>14.11 bit</em>, per-band mean <em>13.62 bit</em> (0.49 bit ≈ 3.5%).<br>Also, the Baseline timing covers only the histogram and the MTF timing only rank generation; neither includes entropy coding, so the end-to-end gap is smaller than the factor shown.";
+      evBase.innerHTML = "Measured: on scene01 the global H₀ = <em>14.11 bit</em> and the per-band mean is <em>13.62 bit</em> (0.49 bit ≈ 3.5%); averaged over the 8 mosaic scenes: 14.08 vs 13.38 bit (≈4.9%).<br>Also, the Baseline timing covers only the histogram and the MTF timing only rank generation; neither includes entropy coding, so the end-to-end gap is smaller than the factor shown.";
     }
     var evHil = document.getElementById("evHil");
     if (evHil && hilMTF && bsqMTF) {
       var dropH = (hilMTF.ratio / bsqMTF.ratio - 1) * 100;
       evHil.innerHTML = "On this dataset: 3D Hilbert <em>" + hilMTF.ratio.toFixed(4) +
-        "×</em> vs BSQ <em>" + bsqMTF.ratio.toFixed(4) + "×</em>（" + dropH.toFixed(1) +
-        "%). The stronger the spectral correlation, the more likely this flips positive — see Pavia.";
+        "×</em> vs BSQ <em>" + bsqMTF.ratio.toFixed(4) + "×</em> (" + dropH.toFixed(1) +
+        "%). The larger the spectral penalty (spectral ΔH − spatial ΔH), the more likely 3D Hilbert loses; a negative penalty flips it positive (see Pavia).";
     }
   }
 

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -119,13 +119,13 @@
           <span class="ev" id="evTs">—</span></li>
         <li><b>Baseline caveat.</b> The Baseline uses one global frequency table; because the bands differ greatly in scale, a per-band entropy coder would raise the baseline by about 3.5%.
           <span class="ev" id="evBase">—</span></li>
-        <li><b>The cost of 3D Hilbert.</b> The 3D curve folds in a spectral axis whose values almost never repeat exactly, which breaks spatial continuity and lowers the hit rate.
+        <li><b>The cost of 3D Hilbert.</b> On the main dataset, the 3D curve folds in a spectral axis whose values almost never repeat exactly, which breaks spatial continuity and lowers the hit rate.
           <span class="ev" id="evHil">—</span></li>
-        <li><b>MTFE moves only on every second request.</b> The 2nd, 4th, 6th, ... request to an item moves it to the front; the 1st, 3rd, 5th, ... leave it in place. That halves the number of moves and the encode time, at a cost of 0.2%–0.4% in ratio on most configurations (Pavia/BIP and Pavia/3D lose 1.1% and 0.8%).
+        <li><b>MTFE moves only on every second request.</b> The 2nd, 4th, 6th, ... request to an item moves it to the front; the 1st, 3rd, 5th, ... leave it in place. That halves the number of moves and the encode time, at a cost of 0.2%–0.4% in ratio on most configurations; Pavia/BIP and Pavia/3D lose 1.1% and 0.8%, while CAVE/BSQ and Pavia/BSQ are 0.04% and 0.15% higher.
           <span class="ev">MS-mosaic 1.166 vs 1.168, CAVE 1.144 vs 1.144, Pavia 1.387 vs 1.385 (MTFE vs MTF, BSQ linearisation).</span></li>
       </ol>
 
-      <div class="penalty-cap">Spectral penalty = spectral ΔH − spatial ΔH (positive means crossing a band costs more than crossing a pixel)</div>
+      <div class="penalty-cap">Spectral penalty = spectral ΔH − spatial ΔH (positive means crossing a band costs more than crossing a pixel). MS-mosaic values are the mean of the 8 scenes; CAVE and Pavia each have one cube.</div>
       <table class="penalty">
         <thead>
           <tr>
@@ -133,7 +133,7 @@
           </tr>
         </thead>
         <tbody>
-          <tr><td>MS-mosaic</td><td>16</td><td>11.07 bit</td><td>15.38 bit</td><td class="bad">+4.32 bit</td><td class="bad">−2.5%</td></tr>
+          <tr><td>MS-mosaic</td><td>16</td><td>10.45 bit</td><td>15.34 bit</td><td class="bad">+4.89 bit</td><td class="bad">−2.5%</td></tr>
           <tr><td>CAVE</td><td>31</td><td>11.72 bit</td><td>11.48 bit</td><td class="good">−0.25 bit</td><td class="good">+1.2%</td></tr>
           <tr><td>Pavia</td><td>103</td><td>9.92 bit</td><td>7.36 bit</td><td class="good">−2.56 bit</td><td class="good">+4.5%</td></tr>
         </tbody>
@@ -153,7 +153,7 @@
   <section class="law">
     <div class="law-label">Global conclusion</div>
     <p>No linearisation is universally best. Whether 3D spatial-spectral locality helps depends on the dataset's <b>spectral penalty</b>:
-      at <span class="bad">+4.32 bit</span> 3D trails BSQ by <span class="bad">2.5%</span>,
+      at <span class="bad">+4.89 bit</span> 3D trails BSQ by <span class="bad">2.5%</span>,
       while at <span class="good">−2.56 bit</span> 3D leads by <span class="good">4.5%</span>.</p>
   </section>
 
